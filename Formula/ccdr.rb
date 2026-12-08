@@ -2,9 +2,9 @@
 class Ccdr < Formula
   desc "Unofficial, self-hosted remote for Claude Code Desktop"
   homepage "https://github.com/Woo0ood/claude-code-desktop-remote"
-  url "https://github.com/Woo0ood/claude-code-desktop-remote/releases/download/v0.1.0/ccdr-macos.tar.gz"
-  version "0.1.0"
-  sha256 "8d973515b6691784db7466c1729cc133b48a16dfeb1349610aaa0e9260daeab8"
+  url "https://github.com/Woo0ood/claude-code-desktop-remote/releases/download/v0.2.0/ccdr-macos.tar.gz"
+  version "0.2.0"
+  sha256 "719ef9c7a91af1114d7684f5e7a01d1632089f450d194ddb74677af8d71214e4"
   license "MIT"
 
   depends_on :macos
